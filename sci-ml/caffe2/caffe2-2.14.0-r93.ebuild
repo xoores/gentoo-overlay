@@ -23,10 +23,10 @@ MYP=${MYPN}-${PV}
 CK_COMMIT=5a74dec07a894484b9489d0c0e00cd3b52652d18
 CK_P=composable_kernel-${CK_COMMIT:0:8}
 
-FLASH_PV=2.7.4
+FLASH_COMMIT=14c377950125c70b7a9dabf9c561fca53715ac7d
 FLASH_PN=flash-attention
-FLASH_P=${FLASH_PN}-${FLASH_PV}
-FLASH_ATT_URI="https://github.com/Dao-AILab/${FLASH_PN}/archive/refs/tags/v${FLASH_PV}.tar.gz -> ${FLASH_P}.gh.tar.gz"
+FLASH_P=${FLASH_PN}-${FLASH_COMMIT}
+FLASH_ATT_URI="https://github.com/Dao-AILab/${FLASH_PN}/archive/${FLASH_COMMIT}.tar.gz -> ${FLASH_PN}-${FLASH_COMMIT:0:8}.gh.tar.gz"
 
 DESCRIPTION="A deep learning framework"
 HOMEPAGE="https://pytorch.org/"

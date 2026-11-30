@@ -876,7 +876,7 @@ RDEPEND="
 			>=dev-python/fastsafetensors-0.3.3[${PYTHON_SINGLE_USEDEP}]
 			>=dev-python/nvidia-cudnn-frontend-1.31.0[${PYTHON_USEDEP}]
 			~dev-python/nvidia-cutlass-dsl-4.8.0[${PYTHON_USEDEP}]
-			~virtual/triton-3.8.0[${PYTHON_USEDEP}]
+			~virtual/triton-3.8.0[cuda,${PYTHON_USEDEP}]
 		')
 		dev-util/nvidia-cuda-toolkit:=
 	)

@@ -10,12 +10,13 @@ inherit python-r1
 DESCRIPTION="Virtual for the Triton GPU-kernel compiler (source build or binary wheel)"
 SLOT="0"
 KEYWORDS="~amd64"
+IUSE="cuda"
 REQUIRED_USE="${PYTHON_REQUIRED_USE}"
 
 RDEPEND="
 	${PYTHON_DEPS}
 	|| (
-		~dev-python/triton-${PV}[${PYTHON_USEDEP}]
+		~dev-python/triton-${PV}[cuda?,${PYTHON_USEDEP}]
 		~dev-python/triton-bin-${PV}[${PYTHON_USEDEP}]
 	)
 "
