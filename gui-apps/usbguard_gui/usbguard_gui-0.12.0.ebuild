@@ -11,11 +11,20 @@ DESCRIPTION="A vibe coded KDE/Qt system tray GUI for USBGuard."
 HOMEPAGE="https://github.com/gunchev/usbguard_gui"
 SRC_URI="https://github.com/gunchev/usbguard_gui/archive/refs/tags/v${PV}.tar.gz -> ${P}.tar.gz"
 
-LICENSE="AS-IS"
+LICENSE="GPL-2.0"
 SLOT="0"
 KEYWORDS="~amd64 ~x86"
 
 DEPEND="
 	dev-python/pyqt6
 	dev-python/dbus-fast
+	sys-auth/polkit
 "
+
+distutils_enable_tests pytest
+
+python_install() {
+	distutils-r1_python_install
+	insinto /etc/polkit-1/rules.d/
+	doins rpm/70-usbguard_gui.rules
+}
